@@ -7,6 +7,6 @@ Logs
 obj
 *.sln
 .vs
-.idea
+.idea/
 .vsconfig
-.user
+*.sln.DotSettings.user
