@@ -13,7 +13,11 @@ OcclusionCullingSettings:
 --- !u!104 &2
 RenderSettings:
   m_ObjectHideFlags: 0
+<<<<<<< HEAD
   serializedVersion: 9
+=======
+  serializedVersion: 10
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_Fog: 0
   m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   m_FogMode: 3
@@ -38,12 +42,19 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 705507994}
+<<<<<<< HEAD
+=======
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 12
+<<<<<<< HEAD
   m_GIWorkflowMode: 1
+=======
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_GISettings:
     serializedVersion: 2
     m_BounceScale: 1
@@ -66,9 +77,12 @@ LightmapSettings:
     m_LightmapParameters: {fileID: 0}
     m_LightmapsBakeMode: 1
     m_TextureCompression: 1
+<<<<<<< HEAD
     m_FinalGather: 0
     m_FinalGatherFiltering: 1
     m_FinalGatherRayCount: 256
+=======
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
     m_ReflectionCompression: 2
     m_MixedBakeMode: 2
     m_BakeBackend: 1
@@ -242,7 +256,11 @@ Transform:
   m_GameObject: {fileID: 552615060}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+<<<<<<< HEAD
   m_LocalPosition: {x: 1.101, y: 0, z: -3.757}
+=======
+  m_LocalPosition: {x: 1.373, y: 0, z: -3.757}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -800,6 +818,11 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+<<<<<<< HEAD
+=======
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -858,9 +881,14 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 705507993}
   m_Enabled: 1
+<<<<<<< HEAD
   serializedVersion: 10
   m_Type: 1
   m_Shape: 0
+=======
+  serializedVersion: 11
+  m_Type: 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
   m_Intensity: 1
   m_Range: 10
@@ -1084,8 +1112,13 @@ Mesh:
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
+<<<<<<< HEAD
   m_MeshMetrics[0]: 1.4642656
   m_MeshMetrics[1]: 1
+=======
+  'm_MeshMetrics[0]': 1.4642656
+  'm_MeshMetrics[1]': 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -1121,7 +1154,11 @@ Transform:
   m_GameObject: {fileID: 843894470}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+<<<<<<< HEAD
   m_LocalPosition: {x: 5.444, y: 0, z: -4.317}
+=======
+  m_LocalPosition: {x: 4.777, y: 0, z: -4.317}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1627,10 +1664,19 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+<<<<<<< HEAD
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 16a27840c93e014469e411fb0e09a128, type: 2}
+=======
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2195,6 +2241,11 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+<<<<<<< HEAD
+=======
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2254,7 +2305,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 895030710}
   m_Enabled: 1
   m_EditorHideFlags: 0
+<<<<<<< HEAD
   m_Script: {fileID: 11500000, guid: 22f08cc26a1f449c8fe48fe1374274d8, type: 3}
+=======
+  m_Script: {fileID: 11500000, guid: fe5597794b86a8445bff420f6db6c851, type: 3}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_Name: 
   m_EditorClassIdentifier: 
   Transforms:
@@ -2265,7 +2320,11 @@ MonoBehaviour:
   HullDrawingOptions: 8
   DrawIsCollided: 1
   DrawIntersection: 1
+<<<<<<< HEAD
   LogContact: 1
+=======
+  LogContact: 0
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
 --- !u!4 &895030712
 Transform:
   m_ObjectHideFlags: 0
@@ -2275,7 +2334,11 @@ Transform:
   m_GameObject: {fileID: 895030710}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+<<<<<<< HEAD
   m_LocalPosition: {x: -15.726, y: 0, z: 4.56}
+=======
+  m_LocalPosition: {x: -15.4, y: 0, z: 4.56}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2442,8 +2505,13 @@ Mesh:
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
+<<<<<<< HEAD
   m_MeshMetrics[0]: 1
   m_MeshMetrics[1]: 1
+=======
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -2607,8 +2675,13 @@ Mesh:
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
+<<<<<<< HEAD
   m_MeshMetrics[0]: 1.4642656
   m_MeshMetrics[1]: 1
+=======
+  'm_MeshMetrics[0]': 1.4642656
+  'm_MeshMetrics[1]': 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -2772,8 +2845,13 @@ Mesh:
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
+<<<<<<< HEAD
   m_MeshMetrics[0]: 1
   m_MeshMetrics[1]: 1
+=======
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -2860,7 +2938,11 @@ Transform:
   m_GameObject: {fileID: 1684599808}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+<<<<<<< HEAD
   m_LocalPosition: {x: 1.906, y: 0, z: -3.772}
+=======
+  m_LocalPosition: {x: 1.915, y: 0, z: -3.772}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2883,6 +2965,11 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+<<<<<<< HEAD
+=======
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -5147,6 +5234,11 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+<<<<<<< HEAD
+=======
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -5209,7 +5301,11 @@ Transform:
   m_GameObject: {fileID: 2000962620}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+<<<<<<< HEAD
   m_LocalPosition: {x: 4.072, y: -0.281, z: -4.073}
+=======
+  m_LocalPosition: {x: 3.325, y: 0, z: -3.759}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7411,10 +7507,19 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+<<<<<<< HEAD
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 16a27840c93e014469e411fb0e09a128, type: 2}
+=======
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7451,8 +7556,12 @@ LightingSettings:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Settings.lighting
+<<<<<<< HEAD
   serializedVersion: 6
   m_GIWorkflowMode: 1
+=======
+  serializedVersion: 8
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_EnableBakedLightmaps: 1
   m_EnableRealtimeLightmaps: 1
   m_RealtimeEnvironmentLighting: 1
@@ -7462,6 +7571,11 @@ LightingSettings:
   m_UsingShadowmask: 1
   m_BakeBackend: 1
   m_LightmapMaxSize: 1024
+<<<<<<< HEAD
+=======
+  m_LightmapSizeFixed: 0
+  m_UseMipmapLimits: 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_BakeResolution: 40
   m_Padding: 2
   m_LightmapCompression: 3
@@ -7479,9 +7593,12 @@ LightingSettings:
   m_RealtimeResolution: 2
   m_ForceWhiteAlbedo: 0
   m_ForceUpdates: 0
+<<<<<<< HEAD
   m_FinalGather: 0
   m_FinalGatherRayCount: 256
   m_FinalGatherFiltering: 1
+=======
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_PVRCulling: 1
   m_PVRSampling: 1
   m_PVRDirectSampleCount: 32
@@ -7505,8 +7622,11 @@ LightingSettings:
   m_PVRFilteringAtrousPositionSigmaDirect: 0.5
   m_PVRFilteringAtrousPositionSigmaIndirect: 2
   m_PVRFilteringAtrousPositionSigmaAO: 1
+<<<<<<< HEAD
   m_PVRTiledBaking: 0
   m_NumRaysToShootPerTexel: -1
+=======
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_RespectSceneVisibilityWhenBakingGI: 0
 --- !u!43 &2086567094
 Mesh:
@@ -7665,8 +7785,13 @@ Mesh:
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
+<<<<<<< HEAD
   m_MeshMetrics[0]: 1
   m_MeshMetrics[1]: 1
+=======
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2

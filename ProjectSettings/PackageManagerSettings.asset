@@ -21,7 +21,11 @@ MonoBehaviour:
   m_Registries:
   - m_Id: main
     m_Name: 
+<<<<<<< HEAD
     m_Url: https://packages.unity.cn
+=======
+    m_Url: https://packages.unity.com
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
     m_Scopes: []
     m_IsDefault: 1
     m_Capabilities: 7
@@ -31,6 +35,11 @@ MonoBehaviour:
   m_RegistryInfoDraft:
     m_Modified: 0
     m_ErrorMessage: 
+<<<<<<< HEAD
     m_UserModificationsInstanceId: -840
     m_OriginalInstanceId: -842
+=======
+    m_UserModificationsInstanceId: -892
+    m_OriginalInstanceId: -894
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
   m_LoadAssets: 0

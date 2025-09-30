@@ -293,3 +293,7 @@ InputManager:
     type: 0
     axis: 0
     joyNum: 0
+<<<<<<< HEAD
+=======
+  m_UsePhysicalKeys: 1
+>>>>>>> b7679c71742475dc3aef6d49ce0327ab96cf2d67
