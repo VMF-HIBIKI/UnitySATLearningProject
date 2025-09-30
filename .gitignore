@@ -7,3 +7,6 @@ Logs
 obj
 *.sln
 .vs
+.idea
+.vsconfig
+.user
